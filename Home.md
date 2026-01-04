@@ -1,4 +1,4 @@
-# Welcome to the Sugo Protectorwiki!
+# Welcome to the Sugo Protector wiki!
 
 ## 产品介绍
 
