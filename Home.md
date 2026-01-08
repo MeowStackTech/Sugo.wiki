@@ -14,9 +14,10 @@ Sugo Protector 是一款面向多平台的应用保护产品，支持常见可�
 
 ## 关注微信公众号
 
-![微信公众号](gzh.jpg)
+![微信公众号](https://i.v2ex.co/7Acv91Ea.jpeg)
 
 ## 使用文档
 
 - [[Sugo Protector（GUI）使用文档|GUI-使用文档]]
 - [[Sugo Protector（CUI）使用文档|CUI-使用文档]]
+
