@@ -24,6 +24,7 @@ Sugo Protector 是一款面向多平台的应用保护产品，支持常见可�
 ## 联系方式
 
 - 邮箱：contact@meowstack.com
+- 公众号 **「喵栈科技」** 在线客服
 
 
 ## 关注微信公众号
@@ -33,7 +34,7 @@ Sugo Protector 是一款面向多平台的应用保护产品，支持常见可�
 
 ## 使用文档
 
-- [[下载安装|下载安装]]
+- [[Sugo Protector下载安装|下载安装]]
 - [[Sugo Protector（GUI）使用文档|GUI-使用文档]]
 - [[Sugo Protector（CUI）使用文档|CUI-使用文档]]
 
